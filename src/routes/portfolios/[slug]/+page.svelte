@@ -1,8 +1,15 @@
 <style>
-div {
-    grid-area: content;
+section div div {
+    border: 2px;
+    border-color: black;
+    border-style: solid;
+    padding: 10px;
+    margin: 10px;
 }
-
+#summary {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
 </style>
 
 <nav id="portfolios">
@@ -12,22 +19,25 @@ div {
 </nav>
 
 <div>
-<section>
-    <div>
-        <h1>Balance</h1>
-    </div>
-    <div>
-        <h1>Total Profit & Loss</h1>
-    </div>
-    <div>
-        <h1>Overall Performance Rating</h1>
-    </div>
-</section>
-
-<section>Historical Graph</section>
-<section><h1>Asset Correlations</h1></section>
-<section><h1>Trade Log</h1></section>
-<section><h1>Asset Breakdown</h1></section>
-<section><h1>Overall Risk</h1></section>
-<section><h1>Drawdowns</h1></section>
+    <section>
+        <h1>Portfolio Name</h1>
+    </section>
+    <section>
+        <h1>Summary</h1>
+        <div id="summary">
+            <div style="grid-column: 1;">
+                <h2>Start Date</h2>
+                <p>YYYY-MM-DD</p>
+                <h2>End Date</h2>
+                <p>YYYY-MM-DD</p>
+                <h2>Starting Capital</h2>
+                <p>$1,000,000.00</p>
+                <h1>Final Capital</h1>
+                <p>$1,200,345.12</p>
+            </div>
+            <div style="grid-column: 2;">
+                grid
+            </div>
+        </div>
+    </section>
 </div>
